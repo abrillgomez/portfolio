@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "title": "Abril Gómez | Full Stack Developer",
+    "description": "Desarrolladora Full Stack SSR con 3 años de experiencia en desarrollo web. Especializada en React, TypeScript y Next.js, con sólida experiencia en desarrollo backend y arquitecturas end-to-end.",
+    "keywords": [
+      "Full Stack Developer",
+      "React",
+      "Next.js",
+      "Node.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "SQL",
+      "Clerk",
+      "Web Developer",
+      "La Plata"
+    ]
+  },
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto",
+    "contactCta": "Contactar",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "switchLanguage": "Cambiar idioma",
+    "scrollToExperience": "Ir a experiencia"
+  },
+  "theme": {
+    "toggle": "Cambiar tema",
+    "light": "Cambiar a modo claro",
+    "dark": "Cambiar a modo oscuro"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "firstName": "Abril",
+    "lastName": "Gómez",
+    "role": "Full Stack Developer Ssr.",
+    "tagline": "Lidero el desarrollo de <strong>arquitecturas end-to-end</strong>, priorizando el <strong>rendimiento</strong>, la <strong>escalabilidad</strong> y la <strong>calidad del código</strong>.",
+    "aboutIntro": "Enfocada en construir <primary>plataformas robustas.</primary> Utilizo <strong>React, TypeScript y Next.js</strong> junto a tecnologías de backend para transformar lógicas de negocio complejas en sistemas rápidos, eficientes y preparados para escalar.",
+    "aboutExperience": "<strong>Full Stack Ssr</strong> con <strong>3 años de experiencia</strong>. En mi paso por <link>Indicum Technology</link>, lideré la arquitectura de aplicaciones desde cero y la migración de sistemas legacy. Además, rediseñé módulos críticos de bases de datos y logística <strong>(PHP/SQL)</strong>, implementando funcionalidades end-to-end que <strong>redujeron a la mitad la latencia</strong> en producción.",
+    "aboutEducation": "Actualmente curso <strong>Analista Programador Universitario</strong> en la <strong>UNLP</strong> mientras sigo potenciando mi perfil hacia la gestión de bases de datos y arquitecturas SaaS.",
+    "location": "La Plata, Buenos Aires, Argentina",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "educationTitle": "Educación",
+    "certificationsTitle": "Certificaciones",
+    "credential": "Ver credencial",
+    "jobs": [
+      {
+        "period": "Oct 2024 — Dic 2025",
+        "role": "Frontend Developer",
+        "company": "Indicum Technology",
+        "description": [
+          "Única referente técnica de frontend en equipo de 3.",
+          "Definí la arquitectura y estándares de calidad, liderando el desarrollo de 7 aplicaciones desde cero con React/TypeScript/Redux.",
+          "Migré sistemas críticos de jQuery a React/TypeScript, optimizando sustancialmente el rendimiento y mantenibilidad."
+        ],
+        "technologies": [
+          "React.js",
+          "TypeScript",
+          "Redux Toolkit",
+          "Next.js",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "period": "Feb 2023 — Oct 2024",
+        "role": "Full Stack Developer",
+        "company": "Indicum Technology",
+        "description": [
+          "Rediseñé módulos críticos de Logística y Ventas PHP/SQL e implementé un sistema de mails con lógica de roles.",
+          "Desarrollé funcionalidades end-to-end e integré APIs REST, logrando una reducción de 10s a 5s en la latencia de respuesta en producción."
+        ],
+        "technologies": ["PHP", "SQL", "JavaScript", "REST APIs", "jQuery"]
+      }
+    ],
+    "education": [
+      {
+        "period": "Feb 2025 — Actualidad",
+        "title": "Analista Programador Universitario",
+        "institution": "Universidad Nacional de La Plata",
+        "location": "La Plata, Buenos Aires"
+      }
+    ],
+    "certifications": [
+      {
+        "period": "Mayo 2026",
+        "title": "Claude Code in Action",
+        "institution": "Anthropic",
+        "link": "https://verify.skilljar.com/c/24yfpjgotcog"
+      },
+      {
+        "period": "Sep 2023 — Oct 2024",
+        "title": "Frontend Developer",
+        "institution": "Digital House"
+      },
+      {
+        "period": "Feb 2022 — Sep 2023",
+        "title": "Certified Tech Developer",
+        "institution": "Digital House"
+      },
+      {
+        "period": "Ago 2021 — Jul 2022",
+        "title": "Full Stack Developer",
+        "institution": "Potrero Digital"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Proyectos",
+    "inProgress": "En progreso",
+    "comingSoon": "Próximamente",
+    "screenshotAlt": "Screenshot de {title}",
+    "viewRepo": "Ver repositorio en GitHub",
+    "viewDemo": "Ver demo en vivo",
+    "items": [
+      {
+        "title": "Platty",
+        "description": "Plataforma SaaS multi-tenant para restaurantes que reemplaza los menús impresos por menús digitales accesibles vía QR.",
+        "technologies": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS 4",
+          "shadcn/ui",
+          "Prisma 7",
+          "PostgreSQL",
+          "NextAuth.js",
+          "Zustand",
+          "AWS S3",
+          "Tesseract.js",
+          "Vitest"
+        ],
+        "features": [
+          "Menú público accesible vía QR sin descargas, con regeneración instantánea por invalidación de caché (sin rebuilds).",
+          "Backoffice con roles de equipo para gestionar platos, precios, categorías, fotos y personalización de marca.",
+          "Importación automatizada de cartas desde PDF, Word, Excel e imágenes mediante OCR server-side (Tesseract + PDF.js).",
+          "Suscripciones recurrentes con Mercado Pago (webhooks firmados, trial y control de límites por plan Free/Pro en servidor).",
+          "Soporte multi-idioma (ES/EN con next-intl), exportación a PDF, suite de tests unitarios (Vitest) y CI/CD con GitHub Actions."
+        ],
+        "status": "in-progress",
+        "github": null,
+        "demo": "https://platty.com.ar/",
+        "image": "/projects/platty.png"
+      },
+      {
+        "title": "Mood Capsule",
+        "description": "App mobile para registrar el estado de ánimo diario mediante cápsulas de texto. Permite escribir una frase por día, elegir un mood y releer entradas pasadas. Proyecto de aprendizaje de React Native con Expo.",
+        "technologies": [
+          "React Native",
+          "Expo",
+          "AsyncStorage",
+          "React Navigation"
+        ],
+        "features": [
+          "Registro diario de mood con texto libre",
+          "Selector de estado de ánimo (feliz / neutro / mal)",
+          "Historial de cápsulas con fecha y color según mood",
+          "Detalle de cada entrada al tocarla",
+          "Persistencia local con AsyncStorage"
+        ],
+        "mobile": true,
+        "github": "https://github.com/abrillgomez/mood-capsule",
+        "demo": null,
+        "image": "/projects/mood-capsule.jpeg"
+      },
+      {
+        "title": "Digital Money House",
+        "description": "Aplicación de billetera virtual que permite realizar pagos de servicios, gestionar finanzas personales y operar desde cualquier dispositivo. Incluye sistema de autenticación, dashboard con actividad, gestión de medios de pago e historial de transacciones.",
+        "technologies": [
+          "Next.js 14",
+          "TypeScript",
+          "Tailwind CSS",
+          "React Hook Form",
+          "Yup",
+          "Axios",
+          "JWT",
+          "Docker",
+          "Swagger"
+        ],
+        "features": [
+          "Autenticación y registro de usuarios",
+          "Dashboard con balance y actividad reciente",
+          "Gestión de tarjetas y medios de pago",
+          "Pago de servicios con búsqueda",
+          "Historial de transacciones con filtros"
+        ],
+        "github": "https://github.com/abrillgomez/digital-money-house",
+        "demo": "https://digital-money-house-one.vercel.app/",
+        "image": "/projects/digital-money.png"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "languagesTitle": "Idiomas",
+    "categories": [
+      {
+        "title": "Frontend & UI",
+        "skills": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "React Native",
+          "Expo",
+          "Redux Toolkit",
+          "Zustand",
+          "Clerk",
+          "Web Performance",
+          "Responsive Design",
+          "Material UI"
+        ]
+      },
+      {
+        "title": "Backend & DB",
+        "skills": [
+          "Node.js",
+          "PostgreSQL",
+          "Prisma",
+          "Supabase",
+          "APIs REST",
+          "NextAuth.js",
+          "MySQL",
+          "PHP",
+          "Arquitectura de software",
+          "Java"
+        ]
+      },
+      {
+        "title": "Herramientas",
+        "skills": [
+          "Git",
+          "GitHub",
+          "Vercel",
+          "AWS",
+          "CI/CD",
+          "Vitest",
+          "Postman",
+          "Swagger",
+          "Docker",
+          "Figma",
+          "Claude AI"
+        ]
+      },
+      {
+        "title": "Metodologías",
+        "skills": ["Testing Unitario", "Code Review", "Scrum", "Kanban"]
+      }
+    ],
+    "languages": [
+      { "name": "Español", "level": "Nativo" },
+      { "name": "Inglés", "level": "B2 - Intermedio Alto" }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "heading": "Si te gustaría hablar sobre un proyecto o simplemente saludar, siempre estoy disponible.",
+    "description": "Estoy abierta a nuevas oportunidades laborales y proyectos freelance. Si tienes una propuesta interesante o simplemente queres conectar, no dudes en contactarme.",
+    "emailCta": "Enviar email",
+    "directTitle": "Contacto directo",
+    "socialTitle": "Redes",
+    "emailLabel": "Email",
+    "locationLabel": "Ubicación",
+    "locationValue": "La Plata, Buenos Aires",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "footer": {
+    "copyright": "© {year} Abril Gómez. Construido con <nextjs>Next.js</nextjs> y <tailwind>Tailwind CSS</tailwind>.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email"
+  }
+}

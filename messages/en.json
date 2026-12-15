@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "title": "Abril Gómez | Full Stack Developer",
+    "description": "Full Stack SSR Developer with 3 years of web development experience. Specialized in React, TypeScript, and Next.js, with solid experience in backend development and end-to-end architectures.",
+    "keywords": [
+      "Full Stack Developer",
+      "React",
+      "Next.js",
+      "Node.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "SQL",
+      "Clerk",
+      "Web Developer",
+      "La Plata"
+    ]
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "contactCta": "Get in touch",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "Switch language",
+    "scrollToExperience": "Scroll to experience"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "firstName": "Abril",
+    "lastName": "Gómez",
+    "role": "Full Stack Developer SSR",
+    "tagline": "I lead the development of <strong>end-to-end architectures</strong>, prioritizing <strong>performance</strong>, <strong>scalability</strong>, and <strong>code quality</strong>.",
+    "aboutIntro": "Focused on building <primary>robust platforms.</primary> I use <strong>React, TypeScript, and Next.js</strong> alongside backend technologies to turn complex business logic into fast, efficient, and scalable systems.",
+    "aboutExperience": "<strong>Full Stack SSR</strong> with <strong>3 years of experience</strong>. During my time at <link>Indicum Technology</link>, I led the architecture of applications from scratch and the migration of legacy systems. I also redesigned critical database and logistics modules <strong>(PHP/SQL)</strong>, implementing end-to-end features that <strong>cut production latency in half</strong>.",
+    "aboutEducation": "I'm currently studying to become a <strong>University Programmer Analyst</strong> at <strong>UNLP</strong>, while continuing to grow my profile toward database management and SaaS architectures.",
+    "location": "La Plata, Buenos Aires, Argentina",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email"
+  },
+  "experience": {
+    "title": "Experience",
+    "educationTitle": "Education",
+    "certificationsTitle": "Certifications",
+    "credential": "View credential",
+    "jobs": [
+      {
+        "period": "Oct 2024 — Dec 2025",
+        "role": "Frontend Developer",
+        "company": "Indicum Technology",
+        "description": [
+          "Sole frontend technical lead in a team of 3.",
+          "Defined the architecture and quality standards, leading the development of 7 applications from scratch with React/TypeScript/Redux.",
+          "Migrated critical systems from jQuery to React/TypeScript, substantially improving performance and maintainability."
+        ],
+        "technologies": [
+          "React.js",
+          "TypeScript",
+          "Redux Toolkit",
+          "Next.js",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "period": "Feb 2023 — Oct 2024",
+        "role": "Full Stack Developer",
+        "company": "Indicum Technology",
+        "description": [
+          "Redesigned critical Logistics and Sales modules in PHP/SQL and implemented an email system with role-based logic.",
+          "Developed end-to-end features and integrated REST APIs, reducing response latency in production from 10s to 5s."
+        ],
+        "technologies": ["PHP", "SQL", "JavaScript", "REST APIs", "jQuery"]
+      }
+    ],
+    "education": [
+      {
+        "period": "Feb 2025 — Present",
+        "title": "University Programmer Analyst",
+        "institution": "National University of La Plata",
+        "location": "La Plata, Buenos Aires"
+      }
+    ],
+    "certifications": [
+      {
+        "period": "May 2026",
+        "title": "Claude Code in Action",
+        "institution": "Anthropic",
+        "link": "https://verify.skilljar.com/c/24yfpjgotcog"
+      },
+      {
+        "period": "Sep 2023 — Oct 2024",
+        "title": "Frontend Developer",
+        "institution": "Digital House"
+      },
+      {
+        "period": "Feb 2022 — Sep 2023",
+        "title": "Certified Tech Developer",
+        "institution": "Digital House"
+      },
+      {
+        "period": "Aug 2021 — Jul 2022",
+        "title": "Full Stack Developer",
+        "institution": "Potrero Digital"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "inProgress": "In progress",
+    "comingSoon": "Coming soon",
+    "screenshotAlt": "Screenshot of {title}",
+    "viewRepo": "View repository on GitHub",
+    "viewDemo": "View live demo",
+    "items": [
+      {
+        "title": "Platty",
+        "description": "Multi-tenant SaaS platform for restaurants that replaces printed menus with digital menus accessible via QR.",
+        "technologies": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS 4",
+          "shadcn/ui",
+          "Prisma 7",
+          "PostgreSQL",
+          "NextAuth.js",
+          "Zustand",
+          "AWS S3",
+          "Tesseract.js",
+          "Vitest"
+        ],
+        "features": [
+          "Public menu accessible via QR without downloads, with instant regeneration through cache invalidation (no rebuilds).",
+          "Backoffice with team roles to manage dishes, prices, categories, photos, and brand customization.",
+          "Automated menu import from PDF, Word, Excel, and images via server-side OCR (Tesseract + PDF.js).",
+          "Recurring subscriptions with Mercado Pago (signed webhooks, trial, and server-side Free/Pro plan limits).",
+          "Multi-language support (ES/EN with next-intl), PDF export, unit test suite (Vitest), and CI/CD with GitHub Actions."
+        ],
+        "status": "in-progress",
+        "github": null,
+        "demo": "https://platty.com.ar/",
+        "image": "/projects/platty.png"
+      },
+      {
+        "title": "Mood Capsule",
+        "description": "Mobile app to log your daily mood through text capsules. Write one sentence a day, choose a mood, and revisit past entries. A React Native with Expo learning project.",
+        "technologies": [
+          "React Native",
+          "Expo",
+          "AsyncStorage",
+          "React Navigation"
+        ],
+        "features": [
+          "Daily mood logging with free-form text",
+          "Mood selector (happy / neutral / bad)",
+          "Capsule history with date and mood-based color",
+          "Detail view for each entry when tapped",
+          "Local persistence with AsyncStorage"
+        ],
+        "mobile": true,
+        "github": "https://github.com/abrillgomez/mood-capsule",
+        "demo": null,
+        "image": "/projects/mood-capsule.jpeg"
+      },
+      {
+        "title": "Digital Money House",
+        "description": "Virtual wallet application that lets you pay bills, manage personal finances, and operate from any device. Includes authentication, an activity dashboard, payment method management, and transaction history.",
+        "technologies": [
+          "Next.js 14",
+          "TypeScript",
+          "Tailwind CSS",
+          "React Hook Form",
+          "Yup",
+          "Axios",
+          "JWT",
+          "Docker",
+          "Swagger"
+        ],
+        "features": [
+          "User authentication and registration",
+          "Dashboard with balance and recent activity",
+          "Card and payment method management",
+          "Service payments with search",
+          "Transaction history with filters"
+        ],
+        "github": "https://github.com/abrillgomez/digital-money-house",
+        "demo": "https://digital-money-house-one.vercel.app/",
+        "image": "/projects/digital-money.png"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "languagesTitle": "Languages",
+    "categories": [
+      {
+        "title": "Frontend & UI",
+        "skills": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "React Native",
+          "Expo",
+          "Redux Toolkit",
+          "Zustand",
+          "Clerk",
+          "Web Performance",
+          "Responsive Design",
+          "Material UI"
+        ]
+      },
+      {
+        "title": "Backend & DB",
+        "skills": [
+          "Node.js",
+          "PostgreSQL",
+          "Prisma",
+          "Supabase",
+          "REST APIs",
+          "NextAuth.js",
+          "MySQL",
+          "PHP",
+          "Software Architecture",
+          "Java"
+        ]
+      },
+      {
+        "title": "Tools",
+        "skills": [
+          "Git",
+          "GitHub",
+          "Vercel",
+          "AWS",
+          "CI/CD",
+          "Vitest",
+          "Postman",
+          "Swagger",
+          "Docker",
+          "Figma",
+          "Claude AI"
+        ]
+      },
+      {
+        "title": "Methodologies",
+        "skills": ["Unit Testing", "Code Review", "Scrum", "Kanban"]
+      }
+    ],
+    "languages": [
+      { "name": "Spanish", "level": "Native" },
+      { "name": "English", "level": "B2 - Upper Intermediate" }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "heading": "If you'd like to talk about a project or just say hi, I'm always available.",
+    "description": "I'm open to new job opportunities and freelance projects. If you have an interesting proposal or just want to connect, don't hesitate to reach out.",
+    "emailCta": "Send email",
+    "directTitle": "Direct contact",
+    "socialTitle": "Social",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "locationValue": "La Plata, Buenos Aires",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "footer": {
+    "copyright": "© {year} Abril Gómez. Built with <nextjs>Next.js</nextjs> and <tailwind>Tailwind CSS</tailwind>.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email"
+  }
+}
